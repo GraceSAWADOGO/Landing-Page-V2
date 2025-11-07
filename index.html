@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>>GridFlow - Optimisez Votre Journée</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- 1. Header avec id="header" -->
+    <header id="header">
+        <!-- Contenu du Header -->
+        <div class="header-group">
+            <!-- 2. Image dans le header avec id="header-img" -->
+            <img id="header-img" class="header-logo" src="https://placehold.co/50x50/3b82f6/ffffff?text=GF" alt="GridFlow Logo" width="50" height="50">
+            <h1 class="header-title">GridFlow</h1>
+        </div>
+
+        <!-- 3. Navigation avec id="nav-bar" -->
+        <nav id="nav-bar" class="main-nav">
+            <ul>
+                <!-- 4. Au moins trois éléments .nav-link -->
+                <li><a class="nav-link" href="#features">Fonctionnalités</a></li>
+                <li><a class="nav-link" href="#video-demo">Démo</a></li>
+                <li><a class="nav-link" href="#tarifs">Tarifs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section d'introduction et formulaire d'inscription -->
+        <section id="hero" class="hero-section">
+            <div class="main-container">
+                <h2>Le Système de Productivité Ultime</h2>
+                <p>
+                    Organisez votre vie, votre travail et vos projets avec l'interface simple et puissante de GridFlow.
+                </p>
+
+                <!-- 7. Formulaire avec id="form" -->
+                <form id="form" action="https://www.freecodecamp.com/email-submit" method="POST" class="cta-form">
+                    <!-- 8, 9, 10. Input email avec id="email", placeholder et validation HTML5 -->
+                    <input type="email" id="email" name="email" required 
+                           placeholder="Entrez votre email pour l'essai gratuit"
+                           class="email-input">
+                    
+                    <!-- 11. Input submit avec id="submit" -->
+                    <input type="submit" id="submit" value="Démarrer Gratuitement"
+                           class="submit-button">
+                </form>
+            </div>
+        </section>
+
+        <!-- Section des fonctionnalités -->
+        <section id="features" class="content-section bg-light section-anchor">
+            <h3>Pourquoi choisir GridFlow ?</h3>
+            
+            <div class="cards-container">
+                
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7"></path></svg>
+                    <h4>Disposition en Grille</h4>
+                    <p>Visualisez toutes vos tâches et projets sur une seule interface en grille personnalisable.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <svg class="card-icon color-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <h4>Flux de Travail Intelligent</h4>
+                    <p>Automatisez les rappels et les transitions d'état entre les colonnes de votre grille.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <svg class="card-icon" style="color: #4f46e5;" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M12 20.005v-2.007m0-12.87a6 6 0 00-4.243 10.243m8.486 0A6 6 0 0012 10.354"></path></svg>
+                    <h4>Collaboration Intuitive</h4>
+                    <p>Partagez vos grilles avec votre équipe et travaillez en temps réel, sans friction.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Vidéo Démo -->
+        <section id="video-demo" class="video-section section-anchor">
+            <div class="main-container">
+                <h3>Découvrez GridFlow en action</h3>
+                <!-- 6. Vidéo embarquée avec id="video" -->
+                <div class="video-container">
+                    <iframe id="video" 
+                            src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                            title="GridFlow Product Demo" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+                <p>
+                    *Vidéo de démonstration mock. Cliquez pour voir le flux de travail optimisé.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section Tarifs -->
+        <section id="tarifs" class="content-section bg-light section-anchor">
+            <h3>Choisissez Votre Plan</h3>
+            
+            <div class="cards-container pricing-container">
+
+                <!-- Plan Basique -->
+                <div class="pricing-card">
+                    <h4 style="color: var(--color-primary);">Personnel</h4>
+                    <p class="price">Gratuit</p>
+                    <p class="period">pour toujours</p>
+                    <ul>
+                        <li><span class="check-icon">✓</span> 1 Utilisateur</li>
+                        <li><span class="check-icon">✓</span> 5 Grilles de Projet</li>
+                        <li><span class="check-icon">✓</span> Support Communautaire</li>
+                    </ul>
+                    <button class="pricing-button default">Commencer</button>
+                </div>
+
+                <!-- Plan Pro (Recommandé) -->
+                <div class="pricing-card highlight">
+                    <h4>Pro</h4>
+                    <p class="price">19€</p>
+                    <p class="period">/ mois</p>
+                    <ul>
+                        <li><span class="check-icon">✓</span> Utilisateurs Illimités</li>
+                        <li><span class="check-icon">✓</span> Grilles Illimitées</li>
+                        <li><span class="check-icon">✓</span> Analyses Avancées</li>
+                        <li><span class="check-icon">✓</span> Support Prioritaire</li>
+                    </ul>
+                    <button class="pricing-button secondary">S'abonner</button>
+                </div>
+
+                <!-- Plan Entreprise -->
+                <div class="pricing-card">
+                    <h4 style="color: var(--color-primary);">Entreprise</h4>
+                    <p class="price">Contactez-nous</p>
+                    <p class="period">Devis personnalisé</p>
+                    <ul>
+                        <li><span class="check-icon">✓</span> Fonctionnalités de Sécurité</li>
+                        <li><span class="check-icon">✓</span> Intégration Personnalisée</li>
+                        <li><span class="check-icon">✓</span> Facturation Annuelle</li>
+                    </ul>
+                    <button class="pricing-button default">Parler à un Expert</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <div class="footer-content">
+                <p>&copy; 2025 GridFlow. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#">Politique de Confidentialité</a>
+                    <a href="#">Conditions d'Utilisation</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+</body>
+</html>
